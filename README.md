@@ -36,12 +36,7 @@ Mechatronics, Robotics, and Automation Engineering undergraduate at **GITAM Deem
 - **Actuation**: Differential dual-thruster control with non-blocking ultrasonic obstacle avoidance.
 - **Repository**: [Aqua-Sentry](https://github.com/DhigveerrajuG/Aqua-Sentry)
 
-### 3. Synchronized Dual-Motor Actuation & PWM Firmware
-*Embedded C++ firmware executing Timer1 31.37 kHz phase-correct PWM soft-start ramping and TETRIX PRIZM closed-loop encoder synchronization.*
-- **Microcontroller**: Arduino Uno/Nano/Mega with L298N, L293D, and BTS7960 motor drivers.
-- **Motor Control**: Soft-start ramping reducing inrush current spikes by 56% and TETRIX PRIZM encoder sync (±2 ticks).
-
-### 4. SIH Operations Engine (`GBlr26sIh`) & GITAM SIH Portal
+### 3. SIH Operations Engine (`GBlr26sIh`) & GITAM SIH Portal
 *Real-time hackathon floor issue-resolution portal and organizer command center for Smart India Hackathon at GITAM Bengaluru VDC.*
 - **SIH Operations Engine**: Built with FastAPI, SQLAlchemy, SQLite, JavaScript, and Server-Sent Events (SSE) — [GBlr26sIh](https://github.com/DhigveerrajuG/GBlr26sIh)
 - **GITAM Bengaluru SIH Portal**: Official portal, team registration, and 24-hour support desk — [GITAMBlrSIH](https://github.com/DhigveerrajuG/GITAMBlrSIH)

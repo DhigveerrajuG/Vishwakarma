@@ -115,28 +115,6 @@ class ConveyorSentinelAI:
             ]
         }
     },
-    'dual-motor': {
-        title: 'Dual-Motor Actuation & Kinematics',
-        subtitle: 'Timer1 PWM Soft-Start & TETRIX PRIZM Sync',
-        badge: 'Embedded Robotics Firmware',
-        summary: 'Arduino C++ firmware utilizing Timer1 31.37 kHz phase-correct PWM and soft-start ramping to reduce inrush current spikes by 56%, alongside TETRIX PRIZM closed-loop encoder synchronization.',
-        architecture: [
-            '<strong>Timer1 31.37 kHz PWM Soft-Start:</strong> Register-level phase-correct PWM ramping written in C++ to eliminate belt slippage, reduce inrush current spikes by 56%, and protect mechanical gearboxes.',
-            '<strong>Inrush Current Damping:</strong> Dampens spike currents through L298N, L293D, and BTS7960 H-Bridge drivers, preventing thermal shutdowns and inductive back-EMF feedback.',
-            '<strong>Closed-Loop Synchronization:</strong> Emergency stop interrupt routines and TETRIX PRIZM encoder synchronization (±2 ticks) under variable mechanical loads.'
-        ],
-        tech: ['C++', 'Arduino', 'TETRIX PRIZM', 'PWM Timers', 'L298N / BTS7960'],
-        github: 'https://github.com/DhigveerrajuG/Vishwakarma',
-        schematics: {
-            label: 'Electrical & Actuation Specifications',
-            specs: [
-                { key: 'Microcontroller', value: 'Arduino Uno / Nano / Mega (Timer1 31.37 kHz PWM)' },
-                { key: 'Driver Stage', value: 'L298N, L293D & BTS7960 Motor Drivers' },
-                { key: 'Inrush Reduction', value: '56% peak current reduction via soft-start ramping' },
-                { key: 'Encoder Sync', value: 'TETRIX PRIZM closed-loop (±2 ticks tolerance)' }
-            ]
-        }
-    },
     'sih-ops': {
         title: 'SIH Operations Engine (GBlr26sIh)',
         subtitle: 'Real-Time Hackathon Floor Issue-Resolution & Command Center',
@@ -167,6 +145,26 @@ class ConveyorSentinelAI:
 function initProjects() {
     initFilters();
     initModals();
+    loadSyncedProfile();
+}
+
+async function loadSyncedProfile() {
+    try {
+        const res = await fetch('./data/profile.json');
+        if (!res.ok) return;
+        const data = await res.json();
+        const bannerText = document.querySelector('.github-banner-text p');
+        if (bannerText && data.user && data.syncedAt) {
+            const syncDate = new Date(data.syncedAt).toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric'
+            });
+            bannerText.textContent = `${data.user.publicRepos} public repositories on @${data.user.login} • Last synced ${syncDate}.`;
+        }
+    } catch {
+        // Keep static fallback content if profile.json is unavailable
+    }
 }
 
 function initFilters() {
