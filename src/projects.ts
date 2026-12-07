@@ -81,61 +81,6 @@ class ConveyorSentinelAI:
             ]
         }
     },
-    'dual-motor': {
-        title: "Synchronized Dual-Motor Actuation",
-        subtitle: "Hardware Firmware & Acceleration Motion Profiles",
-        badge: "Embedded Robotics Firmware",
-        summary: "Arduino C++ firmware utilizing Timer1 31.37 kHz phase-correct PWM and soft-start ramping to reduce inrush current spikes by 56%, alongside TETRIX PRIZM closed-loop encoder synchronization.",
-        architecture: [
-            "<strong>Timer1 31.37 kHz PWM Soft-Start:</strong> Register-level phase-correct PWM ramping written in C++ to eliminate belt slippage, reduce inrush current spikes by 56%, and protect mechanical gearboxes.",
-            "<strong>Inrush Current Damping:</strong> Dampens spike currents through L298N, L293D, and BTS7960 H-Bridge drivers, preventing thermal shutdowns and inductive back-EMF feedback.",
-            "<strong>Closed-Loop Synchronization:</strong> Emergency stop interrupt routines and TETRIX PRIZM encoder synchronization (±2 ticks) under variable mechanical loads."
-        ],
-        tech: ["C++", "Arduino", "TETRIX PRIZM", "PWM Timers", "L298N / BTS7960"],
-        github: "https://github.com/DhigveerrajuG/Vishwakarma",
-        codeSnippet: {
-            language: "cpp",
-            filename: "synchronized_drive.cpp",
-            code: `#include <Arduino.h>
-const uint8_t ENA_PIN = 9;
-const uint8_t ENB_PIN = 10;
-const uint8_t IN1_PIN = 4;
-const uint8_t IN2_PIN = 5;
-const uint8_t IN3_PIN = 6;
-const uint8_t IN4_PIN = 7;
-const uint8_t TARGET_DUTY = 220;
-const uint8_t RAMP_STEP_DELAY_MS = 18;
-void setupMotorTimers() {
-    TCCR1B = (TCCR1B & 0b11111000) | 0x01;
-    pinMode(ENA_PIN, OUTPUT);
-    pinMode(ENB_PIN, OUTPUT);
-    pinMode(IN1_PIN, OUTPUT);
-    pinMode(IN2_PIN, OUTPUT);
-    pinMode(IN3_PIN, OUTPUT);
-    pinMode(IN4_PIN, OUTPUT);
-}
-void executeSoftStartRamping(uint8_t targetDuty) {
-    digitalWrite(IN1_PIN, HIGH); digitalWrite(IN2_PIN, LOW);
-    digitalWrite(IN3_PIN, HIGH); digitalWrite(IN4_PIN, LOW);
-    for (uint8_t duty = 0; duty <= targetDuty; duty += 4) {
-        analogWrite(ENA_PIN, duty);
-        analogWrite(ENB_PIN, duty);
-        delay(RAMP_STEP_DELAY_MS);
-    }
-}`
-        },
-        schematics: {
-            label: "Dual H-Bridge Hardware Interface & Ratings",
-            specs: [
-                { key: "Operating Motor Voltage", value: "12V - 24V DC unregulated rail" },
-                { key: "Peak Inrush Current (Unramped)", value: "3.2A per motor channel" },
-                { key: "Soft-Start Current Peak", value: "1.4A (56% inrush attenuation)" },
-                { key: "PWM Timer Base Frequency", value: "31.37 kHz ultrasonic phase-correct PWM" },
-                { key: "Back-EMF Snubber Array", value: "1N5819 Schottky fast-recovery flyback diodes" },
-                { key: "Logic Isolation", value: "PC817 Optocoupler opto-isolated control lines" }
-            ]
-        }
-    },
     'vision-telemetry': {
         title: "Edge Vision Telemetry & Diagnostics HUD",
         subtitle: "Real-Time Inspection & Actuator Telemetry Dashboard",
@@ -247,6 +192,29 @@ void loop() {
 export function initProjects(): void {
     initFilters();
     initModals();
+    void loadSyncedProfile();
+}
+
+async function loadSyncedProfile(): Promise<void> {
+    try {
+        const res = await fetch('./data/profile.json');
+        if (!res.ok) return;
+        const data = await res.json() as {
+            syncedAt?: string;
+            user?: { login: string; publicRepos: number };
+        };
+        const bannerText = document.querySelector('.github-banner-text p');
+        if (bannerText && data.user && data.syncedAt) {
+            const syncDate = new Date(data.syncedAt).toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric'
+            });
+            bannerText.textContent = `${data.user.publicRepos} public repositories on @${data.user.login} • Last synced ${syncDate}.`;
+        }
+    } catch {
+        // Keep static fallback content if profile.json is unavailable
+    }
 }
 function initFilters(): void {
     const filterBtns = document.querySelectorAll<HTMLButtonElement>('.filter-btn');

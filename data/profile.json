@@ -1,0 +1,70 @@
+{
+  "syncedAt": "2026-12-07T09:12:00.000Z",
+  "user": {
+    "login": "DhigveerrajuG",
+    "name": "Dhigveerraju G",
+    "bio": "I am a Robotics & Artificial Intelligence student based in India. My passion is building physical prototypes—bridging the gap between software algorithms and physical intelligence.",
+    "location": "Bengaluru, India",
+    "publicRepos": 6,
+    "followers": 0,
+    "profileUrl": "https://github.com/DhigveerrajuG",
+    "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
+  },
+  "highlights": [
+    "Won Smart India Hackathon 2026 — Built and delivered a winning solution during a 24-hour hackathon with teammates at GITAM University Bengaluru (VDC).",
+    "GitHub Community Club Workshop — Completed hands-on Git/GitHub training at GITAM Bengaluru and merged my first open-source contribution into main.",
+    "Fusion 360 CAD Workshop — Explored 3D mechanical modeling, simulation, and AI-assisted design with the Dept. of Mechanical Engineering & Design Labs."
+  ],
+  "repositories": [
+    {
+      "name": "Aqua-Sentry",
+      "description": "WasteShark-inspired catamaran floating waste collector prototype using passive hydrodynamic flow-through mesh capture, OpenCV webcam debris tracking with live HSV calibration, Arduino thruster control, and non-blocking ultrasonic avoidance.",
+      "url": "https://github.com/DhigveerrajuG/Aqua-Sentry",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": ["robotics", "opencv", "arduino", "asv"],
+      "updatedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
+      "description": "Real-time industrial belt inspection pipeline detecting longitudinal tears, punctures, and cracks at 42+ FPS using YOLOv8 with a live telemetry HUD and opto-isolated safety relay cutoff (<22ms).",
+      "url": "https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": ["yolov8", "opencv", "computer-vision", "edge-ai"],
+      "updatedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "name": "GBlr26sIh",
+      "description": "Real-time floor issue-resolution portal and organizer command center for Smart India Hackathon, built with FastAPI, SQLAlchemy, SQLite, and Server-Sent Events (SSE).",
+      "url": "https://github.com/DhigveerrajuG/GBlr26sIh",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": ["fastapi", "sqlalchemy", "sqlite", "sse"],
+      "updatedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "name": "GITAMBlrSIH",
+      "description": "Official portal, team registration, and 24-hour support desk for Smart India Hackathon at Venture Development Centre (VDC), GITAM Bengaluru.",
+      "url": "https://github.com/DhigveerrajuG/GITAMBlrSIH",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": ["html", "javascript", "css"],
+      "updatedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "name": "Vishwakarma",
+      "description": "Robotics & AI engineering portfolio showcasing autonomous surface vessels, YOLOv8 edge vision, and real-time systems.",
+      "url": "https://github.com/DhigveerrajuG/Vishwakarma",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": ["portfolio", "typescript", "robotics"],
+      "updatedAt": "2026-12-07T00:00:00Z"
+    }
+  ]
+}
