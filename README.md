@@ -43,13 +43,13 @@ Mechatronics, Robotics, and Automation Engineering undergraduate at **GITAM Deem
 
 ---
 
-## Technical Stack
+## Skills (Currently Learning & Practicing)
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Robotics & Embedded Systems** | C/C++, Arduino, ESP32, TETRIX PRIZM, Register-Level PWM Timers, L298N/L293D/BTS7960, Ultrasonic & IMU Sensors, Optical Encoders |
-| **Computer Vision & Edge AI** | Python 3, Ultralytics YOLOv8, OpenCV, Adaptive HSV Segmentation, PyTorch, Edge TPU / NVIDIA Jetson |
-| **Software, Backend & Tools** | TypeScript, JavaScript (ES2022), HTML5, CSS3, FastAPI, SQLAlchemy, SQLite, SSE, Git, GitHub, Fusion 360 |
+| **Programming Languages** | C, C++, Python |
+| **Robotics & Hardware** | ROS / ROS2 (Learning), Arduino, OpenCV (Basics) |
+| **Developer Tools** | Git, GitHub, HTML5, CSS3, VS Code |
 
 ---
 
