@@ -64,15 +64,14 @@ const PROJECT_DETAILS = {
     },
     'conveyor-sentinel': {
         title: 'Conveyor Sentinel AI',
-        subtitle: 'Autonomous Industrial Conveyor Belt Inspection System',
-        badge: 'Computer Vision & Edge AI',
-        summary: 'A production-grade vision inspection system engineered to run high-throughput surface anomaly classification on moving conveyor belts at 42+ FPS.',
+        subtitle: 'Industrial Conveyor Belt Inspection Prototype',
+        badge: 'Computer Vision',
+        summary: 'Python and OpenCV computer vision prototype exploring conveyor belt surface defect detection (tears, punctures, and cracks) with YOLOv8 object detection and contour analysis.',
         architecture: [
-            '<strong>Dual-Stage Vision Pipeline:</strong> Primary lightweight YOLOv8 object detector fine-tuned on tear and puncture patterns, coupled with an OpenCV morphological contour tracker for high-speed anomaly boundaries.',
-            '<strong>Real-Time Reticle HUD:</strong> Dynamic coordinate overlays marking detected cracks with bounding box confidence percentages at 42+ FPS.',
-            '<strong>Safety Interlock Protocol:</strong> 5-point automated safety routine that communicates defect criticality thresholds to opto-isolated safety stop relays in <22ms.'
+            '<strong>Vision Prototype:</strong> Combines YOLOv8 object detection with OpenCV contour analysis to flag surface tears, punctures, and debris on conveyor belt footage.',
+            '<strong>Frame Processing:</strong> Converts frames to grayscale, applies Gaussian blur and thresholding, and draws bounding overlays on detected regions.'
         ],
-        tech: ['YOLOv8', 'OpenCV', 'Python', 'PyTorch', 'Edge TPU / NVIDIA Jetson'],
+        tech: ['Python', 'OpenCV', 'YOLOv8'],
         github: 'https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System',
         codeSnippet: {
             language: 'python',
@@ -106,26 +105,24 @@ class ConveyorSentinelAI:
         return results, critical_anomaly`
         },
         schematics: {
-            label: 'Vision Pipeline & Relay Interlock Specifications',
+            label: 'Prototype Configuration',
             specs: [
-                { key: 'Inference Resolution', value: '640x640 letterboxed input' },
-                { key: 'Target Frame Rate', value: '42.4 FPS on Edge TPU (TensorRT FP16)' },
-                { key: 'Classification Classes', value: 'Longitudinal Tear, Deep Puncture, Edge Fray, Foreign Object' },
-                { key: 'Interlock Relay Response', value: '< 22ms active-low GPIO cutoff' }
+                { key: 'Input Resolution', value: '640x640 frame input' },
+                { key: 'Detection', value: 'YOLOv8 + OpenCV contour fallback' },
+                { key: 'Target Defects', value: 'Tears, punctures, cracks, and debris' }
             ]
         }
     },
     'sih-ops': {
         title: 'SIH Operations Engine (GBlr26sIh)',
-        subtitle: 'Real-Time Hackathon Floor Issue-Resolution & Command Center',
-        badge: 'Backend & Real-Time Systems',
-        summary: 'Real-time floor issue-resolution portal and organizer command center built for Smart India Hackathon at GITAM Bengaluru.',
+        subtitle: 'Hackathon Floor Issue-Resolution Portal',
+        badge: 'Hackathon Project',
+        summary: 'Issue-resolution portal and organizer coordination tool built during Smart India Hackathon at GITAM Bengaluru to track floor requests and live updates.',
         architecture: [
-            '<strong>FastAPI & SQLAlchemy Core:</strong> Structured REST APIs backed by SQLite persistence for tracking participant queries, mentor dispatches, and floor logistics.',
-            '<strong>Server-Sent Events (SSE):</strong> Live push updates streaming issue state transitions to organizer dashboards without polling overhead.',
-            '<strong>24-Hour Build Reliability:</strong> Built and operated for live hackathon floor coordination at GITAM Bengaluru VDC.'
+            '<strong>Issue Tracking:</strong> Tracks participant queries, mentor dispatches, and floor logistics during the 24-hour hackathon.',
+            '<strong>Live Updates:</strong> Pushes issue status updates to organizer dashboards.'
         ],
-        tech: ['FastAPI', 'SQLAlchemy', 'SQLite', 'JavaScript', 'Server-Sent Events (SSE)'],
+        tech: ['Python', 'JavaScript', 'HTML / CSS'],
         github: 'https://github.com/DhigveerrajuG/GBlr26sIh'
     },
     'gitam-sih-portal': {
@@ -161,6 +158,12 @@ async function loadSyncedProfile() {
                 day: 'numeric'
             });
             bannerText.textContent = `${data.user.publicRepos} public repositories on @${data.user.login} • Last synced ${syncDate}.`;
+        }
+        const highlightsList = document.getElementById('synced-highlights-list');
+        if (highlightsList && Array.isArray(data.highlights) && data.highlights.length > 0) {
+            highlightsList.innerHTML = data.highlights
+                .map(item => `<li>${escapeHtml(item)}</li>`)
+                .join('');
         }
     } catch {
         // Keep static fallback content if profile.json is unavailable

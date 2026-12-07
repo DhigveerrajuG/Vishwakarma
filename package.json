@@ -8,26 +8,6 @@
     "type": "git",
     "url": "https://github.com/DhigveerrajuG/Vishwakarma.git"
   },
-  "scripts": {
-    "build:ts": "tsc",
-    "build": "tsc"
-  },
-  "keywords": [
-    "robotics",
-    "artificial-intelligence",
-    "computer-vision",
-    "yolov8",
-    "opencv",
-    "arduino",
-    "embedded-systems",
-    "physical-intelligence",
-    "portfolio",
-    "typescript"
-  ],
   "author": "Dhigveerraju G",
-  "license": "MIT",
-  "devDependencies": {
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
-  }
+  "license": "MIT"
 }
