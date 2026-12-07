@@ -1,4 +1,3 @@
-import { playBotChirp } from './audio';
 const THEME_KEY = 'dhigveer_portfolio_theme';
 export function initTheme(): void {
     const themeToggleBtn = document.getElementById('theme-toggle-btn');
@@ -13,7 +12,6 @@ export function initTheme(): void {
             document.body.classList.toggle('dark-mode');
             const isDark = document.body.classList.contains('dark-mode');
             localStorage.setItem(THEME_KEY, isDark ? 'dark' : 'light');
-            playBotChirp(isDark ? 320 : 540);
         });
     }
 }

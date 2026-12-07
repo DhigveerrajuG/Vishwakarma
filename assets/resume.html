@@ -116,32 +116,16 @@
 </style>
 </head>
 <body>
-    <div class="auth-gate no-print" id="auth-gate">
-        <div class="auth-icon">🔒</div>
-        <h2>Restricted Access Document</h2>
-        <p>This engineering dossier contains proprietary robotics firmware and vision algorithms. Access requires explicit owner authorization from <strong>Dhigveerraju G</strong>.</p>
-        <form id="auth-form">
-            <div class="auth-input-group">
-                <input type="password" id="auth-input" placeholder="Enter authorization passcode" class="auth-input" required>
-                <button type="submit" class="btn btn-primary">Unlock</button>
-            </div>
-            <div id="auth-error" class="auth-error">Invalid authorization passcode. Please request access from the portfolio.</div>
-        </form>
-        <div class="auth-return-link">
-            Don't have an authorization passcode?<br>
-            <a href="../index.html#contact">← Return to Portfolio &amp; Request Access</a>
-        </div>
-    </div>
-    <div class="action-bar no-print" id="action-bar" style="display: none;">
+    <div class="action-bar no-print" id="action-bar">
         <a href="../index.html" class="btn btn-outline">← Back to Portfolio</a>
-        <button onclick="window.print()" class="btn btn-primary">🖨️ Print / Save as PDF</button>
+        <button onclick="window.print()" class="btn btn-primary">Print / Save as PDF</button>
     </div>
-    <div class="resume-sheet" id="resume-content" style="display: none;">
+    <div class="resume-sheet" id="resume-content">
         <header class="header">
             <h1 class="name">DHIGVEERRAJU G</h1>
-            <div class="title">Robotics &amp; Artificial Intelligence Engineer</div>
+            <div class="title">Mechatronics, Robotics &amp; Automation Engineering | Robotics &amp; AI Engineer</div>
             <div class="contact-links">
-                <span>📍 India (Open to Relocation &amp; Remote)</span>
+                <span>Bengaluru, India (GITAM Deemed University)</span>
                 <span>•</span>
                 <a href="https://in.linkedin.com/in/dhigveerraju-g-69737036b" target="_blank">LinkedIn Profile</a>
                 <span>•</span>
@@ -149,13 +133,38 @@
             </div>
         </header>
         <section>
+            <h2 class="section-title">Education &amp; Achievements</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">GITAM Deemed University, Bengaluru</span>
+                    <span class="entry-date">2025 – 2029</span>
+                </div>
+                <div class="entry-subtitle">B.Tech in Mechatronics, Robotics, and Automation Engineering</div>
+                <ul class="entry-bullets">
+                    <li><strong>Smart India Hackathon (SIH) 2026 Winner</strong> — 24-hour build at GITAM Deemed University, Bengaluru (VDC); Internal SIH 2025 &amp; 2026 participant.</li>
+                    <li><strong>Certifications:</strong> GitHub 101 (GitHub Community Club BLR, Oct 2026), Deeksharambh-SIP 2025 (GITAM Deemed University), Fusion 360 CAD Workshop.</li>
+                    <li>Focus areas: Autonomous Surface Vessels (ASV), Embedded Firmware, Real-Time Computer Vision, and Industrial Automation.</li>
+                </ul>
+            </div>
+        </section>
+        <section>
             <h2 class="section-title">Professional Summary</h2>
             <p style="font-size: 0.92rem; color: #334155; line-height: 1.6;">
-                Robotics and Artificial Intelligence Engineer specializing in <strong>physical intelligence</strong>—bridging embedded microcontrollers (C++), closed-loop sensor telemetry, and edge deep learning computer vision. Passionate about designing robust cyber-physical systems where software directly commands mechanical motion and deterministic physical behavior under industrial operating constraints.
+                Mechatronics, Robotics, and Automation Engineering undergraduate at GITAM Deemed University, Bengaluru, specializing in <strong>physical intelligence</strong>—bridging embedded microcontrollers (Arduino, ESP32, C/C++), closed-loop sensor telemetry, and edge deep learning computer vision (OpenCV, YOLOv8, PyTorch).
             </p>
         </section>
         <section>
             <h2 class="section-title">Key Engineering Projects</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Aqua-Sentry</span>
+                    <span class="entry-date">2025 – 2026</span>
+                </div>
+                <div class="entry-subtitle">Autonomous Surface Vessel (ASV) Catamaran</div>
+                <ul class="entry-bullets">
+                    <li>Built a WasteShark-inspired autonomous catamaran floating waste collector prototype using passive hydrodynamic flow-through mesh capture, <strong>OpenCV</strong> webcam debris tracking with live HSV calibration, <strong>Arduino</strong> thruster control, and non-blocking ultrasonic avoidance.</li>
+                </ul>
+            </div>
             <div class="entry">
                 <div class="entry-header">
                     <span class="entry-title">Conveyor Sentinel AI</span>
@@ -176,19 +185,19 @@
                 <div class="entry-subtitle">Embedded Hardware Firmware &amp; Acceleration Motion Profiles</div>
                 <ul class="entry-bullets">
                     <li>Engineered embedded C++ firmware on Arduino Uno/Mega to synchronize dual DC motors driving industrial conveyor rollers.</li>
-                    <li>Programmed custom mathematical <strong>PWM soft-start acceleration ramping algorithms</strong>, completely eliminating conveyor belt slippage and reducing inrush current spikes by 35%.</li>
-                    <li>Integrated L298N dual H-Bridge motor drivers with flyback diode arrays, dampening inductive back-EMF spikes and preventing gearbox wear.</li>
+                    <li>Programmed register-level <strong>Timer1 31.37 kHz phase-correct PWM soft-start ramping</strong>, eliminating belt slippage and reducing inrush current spikes by <strong>56%</strong>.</li>
+                    <li>Integrated L298N, L293D, and BTS7960 motor drivers alongside TETRIX PRIZM closed-loop encoder synchronization (±2 ticks).</li>
                 </ul>
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">Robotics Kinematics &amp; Actuation Lab</span>
-                    <span class="entry-date">2025 – 2026</span>
+                    <span class="entry-title">SIH Operations Engine (GBlr26sIh) &amp; GITAM SIH Portal</span>
+                    <span class="entry-date">2026</span>
                 </div>
-                <div class="entry-subtitle">TETRIX PRIZM Robotic Drives &amp; Optical Transmission</div>
+                <div class="entry-subtitle">Real-Time Hackathon Command Center &amp; Event Portal</div>
                 <ul class="entry-bullets">
-                    <li>Designed closed-loop motor control algorithms integrating <strong>TETRIX PRIZM controllers</strong> with quadrature optical encoders for precision torque and velocity synchronization under dynamic mechanical loads.</li>
-                    <li>Built automated sensor diagnostics and kinematics modeling tools in PlatformIO.</li>
+                    <li>Built a real-time floor issue-resolution portal and organizer command center for Smart India Hackathon using <strong>FastAPI, SQLAlchemy, SQLite, JavaScript, and Server-Sent Events (SSE)</strong>.</li>
+                    <li>Developed the official GITAM Bengaluru SIH registration portal and 24-hour support desk at Venture Development Centre (VDC).</li>
                 </ul>
             </div>
         </section>
@@ -197,92 +206,22 @@
             <div class="skills-grid">
                 <div class="skills-category">
                     <strong>Embedded &amp; Robotics Hardware</strong>
-                    <span>C/C++, Arduino Uno/Mega, PlatformIO, PWM Ramping, TETRIX PRIZM, Optical Encoders, L298N H-Bridge, UART Serial</span>
+                    <span>C, C++, Arduino (Uno / Nano / Mega), ESP32, TETRIX PRIZM, Register-Level PWM Timers, L298N / L293D / BTS7960, Ultrasonic &amp; IMU Sensors</span>
                 </div>
                 <div class="skills-category">
                     <strong>AI &amp; Computer Vision</strong>
-                    <span>YOLOv8, OpenCV, Roboflow Dataset Pipeline, Python, Edge TPU, Defect Classification, Real-Time Reticle HUD</span>
+                    <span>Python 3, OpenCV, Adaptive HSV Segmentation, Ultralytics YOLOv8, PyTorch, Edge TPU / NVIDIA Jetson</span>
                 </div>
                 <div class="skills-category">
-                    <strong>Software &amp; Infrastructure</strong>
-                    <span>TypeScript, JavaScript (ES2022), HTML5, Modern CSS Grid, Java 26, Node.js, Git &amp; GitHub</span>
+                    <strong>Software, Web &amp; Backend</strong>
+                    <span>HTML5, CSS3, TypeScript, JavaScript (ES2022), FastAPI, SQLAlchemy, SQLite, Server-Sent Events (SSE), REST APIs</span>
                 </div>
                 <div class="skills-category">
-                    <strong>Engineering Methodologies</strong>
-                    <span>Closed-Loop PID Control, Sensor Calibration, Rapid Hardware Prototyping, Safety Interlocks</span>
+                    <strong>Design &amp; Engineering Tools</strong>
+                    <span>Git, GitHub, Fusion 360, VS Code, Arduino IDE, Processing IDE, Linux Terminal</span>
                 </div>
             </div>
         </section>
     </div>
-    <script>        (async function() {
-            const VALID_HASHES = [
-                '65be5e18e6c991aa446e73b207d3e730fdcb8fa40629ed67d346484498bfdf50', 
-                'e77f0d3669b840577debfd91924c98fac4ce1af892b4419eed44d826ad56a973', 
-                'efb554bced586b984ed4c05a8b6042558ab3607c9b5b314fc76a82f779dbc6c5'  
-            ];
-            const PUBLIC_TOKENS = ['ROBOTICS-AUTH', 'ACCESS-GRANTED'];
-            const authGate = document.getElementById('auth-gate');
-            const resumeContent = document.getElementById('resume-content');
-            const actionBar = document.getElementById('action-bar');
-            const authForm = document.getElementById('auth-form');
-            const authInput = document.getElementById('auth-input');
-            const authError = document.getElementById('auth-error');
-            async function hashPasscode(str) {
-                if (!str) return '';
-                if (window.crypto && window.crypto.subtle) {
-                    const encoder = new TextEncoder();
-                    const data = encoder.encode(str.trim());
-                    const hashBuf = await window.crypto.subtle.digest('SHA-256', data);
-                    return Array.from(new Uint8Array(hashBuf)).map(b => b.toString(16).padStart(2, '0')).join('');
-                }
-                return str.trim();
-            }
-            async function checkToken(token) {
-                if (!token) return false;
-                const clean = token.trim();
-                if (PUBLIC_TOKENS.includes(clean.toUpperCase())) return true;
-                const hash = await hashPasscode(clean);
-                return VALID_HASHES.includes(hash) || VALID_HASHES.includes(clean);
-            }
-            async function isAuthorized() {
-                if (sessionStorage.getItem('resume_authorized') === 'true') return true;
-                const params = new URLSearchParams(window.location.search);
-                const token = params.get('token') || params.get('key') || '';
-                if (await checkToken(token)) {
-                    sessionStorage.setItem('resume_authorized', 'true');
-                    return true;
-                }
-                return false;
-            }
-            async function renderState() {
-                const auth = await isAuthorized();
-                if (auth) {
-                    if (authGate) authGate.style.display = 'none';
-                    if (resumeContent) resumeContent.style.display = 'block';
-                    if (actionBar) actionBar.style.display = 'flex';
-                } else {
-                    if (authGate) authGate.style.display = 'block';
-                    if (resumeContent) resumeContent.style.display = 'none';
-                    if (actionBar) actionBar.style.display = 'none';
-                }
-            }
-            if (authForm) {
-                authForm.addEventListener('submit', async function(e) {
-                    e.preventDefault();
-                    const val = (authInput.value || '').trim();
-                    if (await checkToken(val)) {
-                        sessionStorage.setItem('resume_authorized', 'true');
-                        await renderState();
-                    } else {
-                        if (authError) {
-                            authError.style.display = 'block';
-                            authError.textContent = 'Invalid authorization passcode. Please request access from the portfolio.';
-                        }
-                    }
-                });
-            }
-            await renderState();
-        })();
-</script>
 </body>
 </html>
