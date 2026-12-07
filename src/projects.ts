@@ -1,5 +1,4 @@
 import { ProjectDetail, ProjectMap } from './types';
-import { playBotChirp } from './audio';
 export const PROJECT_DETAILS: ProjectMap = {
     'conveyor-sentinel': {
         title: "Conveyor Sentinel AI",
@@ -60,18 +59,40 @@ class ConveyorSentinelAI:
             ]
         }
     },
+    'aqua-sentry': {
+        title: "Aqua-Sentry",
+        subtitle: "Autonomous Surface Vessel (ASV) Catamaran",
+        badge: "Autonomous Marine Robotics",
+        summary: "A WasteShark-inspired autonomous catamaran floating waste collector prototype combining passive hydrodynamic flow-through mesh capture, OpenCV webcam debris tracking with live HSV calibration, Arduino thruster control, and non-blocking ultrasonic avoidance.",
+        architecture: [
+            "<strong>Vision-Guided Debris Tracking:</strong> Real-time OpenCV webcam segmentation with live HSV calibration identifying floating surface waste and computing target bearing offsets.",
+            "<strong>Differential Dual-Thruster Control:</strong> Arduino-based closed-loop motor mixing for catamaran steering, station-keeping, and passive hydrodynamic flow-through collection sweeps.",
+            "<strong>Non-Blocking Ultrasonic Avoidance:</strong> Waterproof ultrasonic sensor array triggering autonomous avoidance maneuvers around shoreline and dock obstacles."
+        ],
+        tech: ["Python", "OpenCV", "Arduino", "C++", "Ultrasonic Sensors", "Differential Thrusters"],
+        github: "https://github.com/DhigveerrajuG/Aqua-Sentry",
+        schematics: {
+            label: "ASV Catamaran Control & Sensor Specifications",
+            specs: [
+                { key: "Hull Configuration", value: "Twin-hull catamaran with center collection bay" },
+                { key: "Primary Controller", value: "Arduino microcontroller + dual motor driver" },
+                { key: "Perception", value: "OpenCV floating debris tracking + ultrasonic array" },
+                { key: "Propulsion", value: "Differential dual underwater thrusters" }
+            ]
+        }
+    },
     'dual-motor': {
         title: "Synchronized Dual-Motor Actuation",
         subtitle: "Hardware Firmware & Acceleration Motion Profiles",
         badge: "Embedded Robotics Firmware",
-        summary: "Firmware engineered to synchronize dual DC motors driving industrial conveyor rollers under variable loads.",
+        summary: "Arduino C++ firmware utilizing Timer1 31.37 kHz phase-correct PWM and soft-start ramping to reduce inrush current spikes by 56%, alongside TETRIX PRIZM closed-loop encoder synchronization.",
         architecture: [
-            "<strong>PWM Soft-Start Ramping:</strong> Custom mathematical acceleration curves written in C++ that step PWM duties linearly to eliminate belt slippage and protect mechanical gearboxes.",
-            "<strong>Inrush Current Damping:</strong> Dampens spike currents through L298N dual H-Bridge drivers, preventing thermal shutdowns and inductive back-EMF feedback.",
-            "<strong>Fail-Safe Logic:</strong> Emergency stop interrupt routines and speed matching routines to ensure synchronized rotation between rollers."
+            "<strong>Timer1 31.37 kHz PWM Soft-Start:</strong> Register-level phase-correct PWM ramping written in C++ to eliminate belt slippage, reduce inrush current spikes by 56%, and protect mechanical gearboxes.",
+            "<strong>Inrush Current Damping:</strong> Dampens spike currents through L298N, L293D, and BTS7960 H-Bridge drivers, preventing thermal shutdowns and inductive back-EMF feedback.",
+            "<strong>Closed-Loop Synchronization:</strong> Emergency stop interrupt routines and TETRIX PRIZM encoder synchronization (±2 ticks) under variable mechanical loads."
         ],
-        tech: ["Arduino Uno/Mega", "C/C++", "PWM Timers", "L298N H-Bridge", "Optocouplers"],
-        github: "https://github.com/DhigveerrajuG",
+        tech: ["C++", "Arduino", "TETRIX PRIZM", "PWM Timers", "L298N / BTS7960"],
+        github: "https://github.com/DhigveerrajuG/Vishwakarma",
         codeSnippet: {
             language: "cpp",
             filename: "synchronized_drive.cpp",
@@ -197,11 +218,35 @@ void loop() {
             ]
         }
     }
+    'sih-ops': {
+        title: "SIH Operations Engine (GBlr26sIh)",
+        subtitle: "Real-Time Hackathon Floor Issue-Resolution & Command Center",
+        badge: "Backend & Real-Time Systems",
+        summary: "Real-time floor issue-resolution portal and organizer command center built for Smart India Hackathon at GITAM Bengaluru.",
+        architecture: [
+            "<strong>FastAPI &amp; SQLAlchemy Core:</strong> Structured REST APIs backed by SQLite persistence for tracking participant queries, mentor dispatches, and floor logistics.",
+            "<strong>Server-Sent Events (SSE):</strong> Live push updates streaming issue state transitions to organizer dashboards without polling overhead.",
+            "<strong>24-Hour Build Reliability:</strong> Built and operated for live hackathon floor coordination at GITAM Bengaluru VDC."
+        ],
+        tech: ["FastAPI", "SQLAlchemy", "SQLite", "JavaScript", "Server-Sent Events (SSE)"],
+        github: "https://github.com/DhigveerrajuG/GBlr26sIh"
+    },
+    'gitam-sih-portal': {
+        title: "GITAM Bengaluru SIH Portal",
+        subtitle: "Official Portal & 24-Hour Support Desk",
+        badge: "Web Engineering",
+        summary: "Official portal, team registration, and 24-hour support desk for Smart India Hackathon at Venture Development Centre (VDC), GITAM Bengaluru.",
+        architecture: [
+            "<strong>Event Registration &amp; Information:</strong> Streamlined team onboarding, problem statement references, and schedule access for SIH participants.",
+            "<strong>24-Hour Support Desk:</strong> Direct coordination interface connecting competing teams with organizers and mentors during the hackathon."
+        ],
+        tech: ["HTML5", "CSS3", "JavaScript"],
+        github: "https://github.com/DhigveerrajuG/GITAMBlrSIH"
+    }
 };
 export function initProjects(): void {
     initFilters();
     initModals();
-    syncRepoStats();
 }
 function initFilters(): void {
     const filterBtns = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
@@ -211,7 +256,6 @@ function initFilters(): void {
             filterBtns.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
             const filter = btn.getAttribute('data-filter') || 'all';
-            playBotChirp(480);
             projectCards.forEach(card => {
                 const category = card.getAttribute('data-category');
                 if (filter === 'all' || category === filter) {
@@ -233,7 +277,6 @@ export function openProjectModal(projectId: string): void {
     const modalBackdrop = document.getElementById('project-modal-backdrop');
     const modalContentArea = document.getElementById('modal-content-area');
     if (!details || !modalContentArea || !modalBackdrop) return;
-    playBotChirp(520);
     modalContentArea.innerHTML = `
         <div style="margin-bottom: 16px;">
             <span class="project-category-badge vision" style="margin-bottom: 8px;">${details.badge}</span>
@@ -242,9 +285,9 @@ export function openProjectModal(projectId: string): void {
         </div>
         <p style="font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 18px; line-height: 1.55;">${details.summary}</p>
         <div class="project-modal-tabs">
-            <button type="button" class="proj-tab-btn active" data-tab="arch">📐 Architecture</button>
-            ${details.codeSnippet ? `<button type="button" class="proj-tab-btn" data-tab="code">💻 Source Code</button>` : ''}
-            ${details.schematics ? `<button type="button" class="proj-tab-btn" data-tab="specs">🔌 Specs & Pins</button>` : ''}
+            <button type="button" class="proj-tab-btn active" data-tab="arch">Architecture</button>
+            ${details.codeSnippet ? `<button type="button" class="proj-tab-btn" data-tab="code">Source Code</button>` : ''}
+            ${details.schematics ? `<button type="button" class="proj-tab-btn" data-tab="specs">Specs &amp; Pins</button>` : ''}
         </div>
         <div class="proj-tab-pane active" id="tab-pane-arch">
             <h4 style="font-size: 1rem; margin-bottom: 12px; border-bottom: 1px solid var(--border-color); padding-bottom: 6px;">Key Engineering Architecture</h4>
@@ -264,9 +307,9 @@ export function openProjectModal(projectId: string): void {
         ${details.codeSnippet ? `
         <div class="proj-tab-pane" id="tab-pane-code" style="display: none;">
             <div class="code-snippet-header">
-                <span class="code-filename">📄 ${details.codeSnippet.filename}</span>
+                <span class="code-filename">${details.codeSnippet.filename}</span>
                 <button type="button" class="btn-copy-code" id="btn-copy-modal-code" title="Copy code snippet">
-                    <span>📋 Copy</span>
+                    <span>Copy</span>
                 </button>
             </div>
             <pre class="code-snippet-pre"><code class="language-${details.codeSnippet.language}" id="code-snippet-target">${escapeHtml(details.codeSnippet.code)}</code></pre>
@@ -292,7 +335,6 @@ export function openProjectModal(projectId: string): void {
         <div style="display: flex; gap: 10px; align-items: center; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border-color);">
             <a href="${details.github}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
                 <span>View Full GitHub Source</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
         </div>
     `;
@@ -304,7 +346,6 @@ export function openProjectModal(projectId: string): void {
             tabBtns.forEach(b => b.classList.remove('active'));
             panes.forEach(p => p.style.display = 'none');
             btn.classList.add('active');
-            playBotChirp(440, 'sine', 0.05);
             const activePane = modalContentArea.querySelector<HTMLElement>(`#tab-pane-${target}`);
             if (activePane) activePane.style.display = 'block';
         });
@@ -315,10 +356,9 @@ export function openProjectModal(projectId: string): void {
         copyBtn.addEventListener('click', async () => {
             try {
                 await navigator.clipboard.writeText(codeTarget.textContent || '');
-                copyBtn.innerHTML = '<span>✅ Copied!</span>';
-                playBotChirp(680, 'sine', 0.1);
+                copyBtn.innerHTML = '<span>Copied!</span>';
                 setTimeout(() => {
-                    copyBtn.innerHTML = '<span>📋 Copy</span>';
+                    copyBtn.innerHTML = '<span>Copy</span>';
                 }, 2000);
             } catch {
                 copyBtn.innerHTML = '<span>Copied!</span>';
@@ -341,35 +381,5 @@ function initModals(): void {
         modalBackdrop.addEventListener('click', (e) => {
             if (e.target === modalBackdrop) modalBackdrop.classList.remove('open');
         });
-    }
-}
-async function syncRepoStats(): Promise<void> {
-    const el = document.getElementById('stats-conveyor-sentinel');
-    if (!el) return;
-    try {
-        const cached = localStorage.getItem('dhigveer_github_sync_v3');
-        if (cached) {
-            const parsed = JSON.parse(cached);
-            if (Date.now() - parsed.timestamp < 3600000 && parsed.repos) {
-                applyStats(parsed.repos, el);
-                return;
-            }
-        }
-        const res = await fetch('https://api.github.com/users/DhigveerrajuG/repos?per_page=100');
-        if (res.ok) {
-            const repos = await res.json();
-            localStorage.setItem('dhigveer_github_sync_v3', JSON.stringify({ repos, timestamp: Date.now() }));
-            applyStats(repos, el);
-        }
-    } catch {
-        el.innerHTML = `<span>⭐ 2</span> <span>🍴 1</span>`;
-    }
-}
-function applyStats(repos: Array<{ name: string; stargazers_count?: number; forks_count?: number }>, el: HTMLElement): void {
-    const match = repos.find(r => r.name.toLowerCase().includes('conveyor') || r.name.toLowerCase().includes('autonomous-industrial'));
-    if (match) {
-        el.innerHTML = `<span>⭐ ${match.stargazers_count || 2}</span> <span>🍴 ${match.forks_count || 1}</span>`;
-    } else {
-        el.innerHTML = `<span>⭐ 2</span> <span>🍴 1</span>`;
     }
 }

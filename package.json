@@ -10,11 +10,7 @@
   },
   "scripts": {
     "build:ts": "tsc",
-    "build:java": "node scripts/build-java.js",
-    "build": "tsc",
-    "start": "node server/server.js",
-    "dev": "node server/server.js",
-    "server:java": "node scripts/start-java.js"
+    "build": "tsc"
   },
   "keywords": [
     "robotics",
@@ -26,8 +22,7 @@
     "embedded-systems",
     "physical-intelligence",
     "portfolio",
-    "typescript",
-    "java"
+    "typescript"
   ],
   "author": "Dhigveerraju G",
   "license": "MIT",
