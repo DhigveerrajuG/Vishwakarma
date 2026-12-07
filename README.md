@@ -23,11 +23,9 @@ Mechatronics, Robotics, and Automation Engineering undergraduate at **GITAM Deem
 
 ## Featured Engineering Projects
 
-### 1. Conveyor Sentinel AI — Autonomous Industrial Belt Inspection System
-*Real-time edge computer vision pipeline detecting tears, punctures, and surface anomalies on moving conveyor lines.*
-- **Performance**: 42+ FPS real-time anomaly classification on edge hardware.
-- **Vision Pipeline**: Ultralytics YOLOv8 object detection paired with OpenCV morphological contour tracking for blur mitigation.
-- **Safety Interlock**: Automated 5-point safety routine triggering industrial relay shutoff in `<22ms`.
+### 1. Conveyor Sentinel AI — Industrial Conveyor Belt Inspection Prototype
+*Python and OpenCV computer vision prototype exploring surface defect detection (tears, punctures, and cracks) on conveyor belts with YOLOv8.*
+- **Stack**: Python, OpenCV, YOLOv8.
 - **Repository**: [Autonomous-Industrial-Conveyor-Belt-Inspection-System](https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System)
 
 ### 2. Aqua-Sentry — Autonomous Surface Vessel (ASV) Catamaran
@@ -37,9 +35,9 @@ Mechatronics, Robotics, and Automation Engineering undergraduate at **GITAM Deem
 - **Repository**: [Aqua-Sentry](https://github.com/DhigveerrajuG/Aqua-Sentry)
 
 ### 3. SIH Operations Engine (`GBlr26sIh`) & GITAM SIH Portal
-*Real-time hackathon floor issue-resolution portal and organizer command center for Smart India Hackathon at GITAM Bengaluru VDC.*
-- **SIH Operations Engine**: Built with FastAPI, SQLAlchemy, SQLite, JavaScript, and Server-Sent Events (SSE) — [GBlr26sIh](https://github.com/DhigveerrajuG/GBlr26sIh)
-- **GITAM Bengaluru SIH Portal**: Official portal, team registration, and 24-hour support desk — [GITAMBlrSIH](https://github.com/DhigveerrajuG/GITAMBlrSIH)
+*Hackathon floor issue-resolution portal and event website for Smart India Hackathon at GITAM Bengaluru VDC.*
+- **SIH Operations Engine**: [GBlr26sIh](https://github.com/DhigveerrajuG/GBlr26sIh)
+- **GITAM Bengaluru SIH Portal**: [GITAMBlrSIH](https://github.com/DhigveerrajuG/GITAMBlrSIH)
 
 ---
 
