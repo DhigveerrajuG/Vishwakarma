@@ -48,7 +48,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -66,15 +66,17 @@
                 <li><a href="#projects" class="nav-link-item">Projects</a></li>
                 <li><a href="#skills" class="nav-link-item">Skills</a></li>
                 <li><a href="#contact" class="nav-link-item">Contact</a></li>
+                <li class="nav-mobile-only"><a href="https://github.com/DhigveerrajuG" target="_blank" rel="noopener" class="nav-link-item">GitHub ↗</a></li>
+                <li class="nav-mobile-only"><a href="https://in.linkedin.com/in/dhigveerraju-g-69737036b" target="_blank" rel="noopener" class="nav-link-item">LinkedIn ↗</a></li>
             </ul>
             <div class="nav-actions">
                 <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Light / Dark Mode" aria-label="Toggle Theme">
                     <span class="theme-icon-dark"><span>Dark</span></span>
                     <span class="theme-icon-light"><span>Light</span></span>
                 </button>
-                <a href="https://github.com/DhigveerrajuG" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">GitHub</a>
-                <a href="https://in.linkedin.com/in/dhigveerraju-g-69737036b" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">LinkedIn</a>
-                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Navigation">
+                <a href="https://github.com/DhigveerrajuG" target="_blank" rel="noopener" class="btn btn-secondary btn-sm nav-desktop-only">GitHub</a>
+                <a href="https://in.linkedin.com/in/dhigveerraju-g-69737036b" target="_blank" rel="noopener" class="btn btn-secondary btn-sm nav-desktop-only">LinkedIn</a>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">
                     <span></span><span></span><span></span>
                 </button>
             </div>
@@ -140,9 +142,9 @@
                         <div class="highlight-box">
                             <strong>Currently Learning:</strong> C, C++, Python, ROS / ROS2 fundamentals, and hands-on robotics prototyping.
                         </div>
-                        <div style="margin-top: 16px;">
-                            <h4 style="font-size: 0.95rem; margin-bottom: 8px;">Recent Highlights</h4>
-                            <ul id="synced-highlights-list" style="margin-left: 18px; font-size: 0.9rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 6px;">
+                        <div class="highlights-block">
+                            <h4 class="highlights-heading">Recent Highlights</h4>
+                            <ul id="synced-highlights-list" class="highlights-list">
                                 <li>Won Smart India Hackathon 2026 — Built and delivered a winning solution during a 24-hour hackathon with teammates at GITAM University Bengaluru (VDC).</li>
                                 <li>GitHub Community Club Workshop — Completed hands-on Git/GitHub training at GITAM Bengaluru and merged my first open-source contribution into main.</li>
                                 <li>Fusion 360 CAD Workshop — Explored 3D mechanical modeling, simulation, and AI-assisted design with the Dept. of Mechanical Engineering &amp; Design Labs.</li>
@@ -313,7 +315,7 @@
                         <div class="skills-column-header">
                             <div>
                                 <h3>Programming Languages</h3>
-                                <p style="font-size: 0.8rem; color: var(--text-muted);">Learning &amp; Practicing</p>
+                                <p class="skills-subtitle">Learning &amp; Practicing</p>
                             </div>
                         </div>
                         <div class="project-tech-tags">
@@ -326,7 +328,7 @@
                         <div class="skills-column-header">
                             <div>
                                 <h3>Robotics &amp; Hardware</h3>
-                                <p style="font-size: 0.8rem; color: var(--text-muted);">Currently Learning</p>
+                                <p class="skills-subtitle">Currently Learning</p>
                             </div>
                         </div>
                         <div class="project-tech-tags">
@@ -339,7 +341,7 @@
                         <div class="skills-column-header">
                             <div>
                                 <h3>Developer Tools</h3>
-                                <p style="font-size: 0.8rem; color: var(--text-muted);">Everyday Workflow</p>
+                                <p class="skills-subtitle">Everyday Workflow</p>
                             </div>
                         </div>
                         <div class="project-tech-tags">

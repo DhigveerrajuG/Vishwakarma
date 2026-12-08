@@ -28,13 +28,20 @@ function initMobileNav() {
     const mobileNavToggle = document.getElementById('mobile-nav-toggle');
     const navLinksList = document.getElementById('nav-links');
     if (mobileNavToggle && navLinksList) {
+        const setOpen = (isOpen) => {
+            navLinksList.classList.toggle('open', isOpen);
+            mobileNavToggle.setAttribute('aria-expanded', String(isOpen));
+        };
         mobileNavToggle.addEventListener('click', () => {
-            navLinksList.classList.toggle('open');
+            setOpen(!navLinksList.classList.contains('open'));
         });
         navLinksList.querySelectorAll('.nav-link-item').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinksList.classList.remove('open');
-            });
+            link.addEventListener('click', () => setOpen(false));
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinksList.classList.contains('open')) {
+                setOpen(false);
+            }
         });
     }
 }
@@ -200,29 +207,29 @@ function openProjectModal(projectId) {
     if (!details || !modalContentArea || !modalBackdrop) return;
 
     modalContentArea.innerHTML = `
-        <div style="margin-bottom: 16px;">
-            <span class="project-category-badge vision" style="margin-bottom: 8px;">${details.badge}</span>
-            <h2 style="font-size: 1.55rem; margin-top: 6px; margin-bottom: 4px;">${details.title}</h2>
-            <h4 style="font-size: 0.92rem; color: var(--primary);">${details.subtitle}</h4>
+        <div class="modal-header">
+            <span class="project-category-badge vision">${details.badge}</span>
+            <h2 class="modal-title">${details.title}</h2>
+            <h4 class="modal-subtitle">${details.subtitle}</h4>
         </div>
-        <p style="font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 18px; line-height: 1.55;">${details.summary}</p>
+        <p class="modal-summary">${details.summary}</p>
         <div class="project-modal-tabs">
             <button type="button" class="proj-tab-btn active" data-tab="arch">Architecture</button>
             ${details.codeSnippet ? '<button type="button" class="proj-tab-btn" data-tab="code">Source Code</button>' : ''}
             ${details.schematics ? '<button type="button" class="proj-tab-btn" data-tab="specs">Specs &amp; Pins</button>' : ''}
         </div>
         <div class="proj-tab-pane active" id="tab-pane-arch">
-            <h4 style="font-size: 1rem; margin-bottom: 12px; border-bottom: 1px solid var(--border-color); padding-bottom: 6px;">Key Engineering Architecture</h4>
-            <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px;">
+            <h4 class="modal-section-heading">Key Engineering Architecture</h4>
+            <ul class="modal-arch-list">
                 ${details.architecture.map(item => `
-                    <li style="display: flex; gap: 10px; font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55;">
-                        <span style="color: var(--primary); font-weight: bold;">▸</span>
+                    <li>
+                        <span class="modal-arch-bullet">▸</span>
                         <div>${item}</div>
                     </li>
                 `).join('')}
             </ul>
-            <h4 style="font-size: 0.95rem; margin-bottom: 10px;">Technologies Utilized</h4>
-            <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px;">
+            <h4 class="modal-tech-heading">Technologies Utilized</h4>
+            <div class="modal-tech-tags">
                 ${details.tech.map(t => `<span class="tech-tag">${t}</span>`).join('')}
             </div>
         </div>
@@ -239,7 +246,7 @@ function openProjectModal(projectId) {
         ` : ''}
         ${details.schematics ? `
         <div class="proj-tab-pane" id="tab-pane-specs" style="display: none;">
-            <h4 style="font-size: 0.98rem; margin-bottom: 12px; border-bottom: 1px solid var(--border-color); padding-bottom: 6px;">${details.schematics.label}</h4>
+            <h4 class="modal-section-heading">${details.schematics.label}</h4>
             <div class="specs-table-container">
                 <table class="specs-table">
                     <tbody>
@@ -254,7 +261,7 @@ function openProjectModal(projectId) {
             </div>
         </div>
         ` : ''}
-        <div style="display: flex; gap: 10px; align-items: center; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border-color);">
+        <div class="modal-footer-actions">
             <a href="${details.github}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
                 <span>View Full GitHub Source</span>
             </a>
@@ -308,6 +315,11 @@ function initModals() {
         modalCloseBtn.addEventListener('click', () => modalBackdrop.classList.remove('open'));
         modalBackdrop.addEventListener('click', (e) => {
             if (e.target === modalBackdrop) modalBackdrop.classList.remove('open');
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modalBackdrop.classList.contains('open')) {
+                modalBackdrop.classList.remove('open');
+            }
         });
     }
 }
