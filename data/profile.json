@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-08T17:44:03.146Z",
+  "syncedAt": "2026-12-09T20:02:36.154Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
     "bio": "I am a Robotics & Artificial Intelligence student based in India. My passion is building physical prototypes—bridging the gap between software algorithms and ph",
     "location": "India",
-    "publicRepos": 6,
+    "publicRepos": 7,
     "followers": 1,
     "profileUrl": "https://github.com/DhigveerrajuG",
     "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
@@ -18,6 +18,24 @@
     "Early Hardware &amp; IoT Prototypes — Built an ESP32 Wi-Fi RC car with IMU crash detection ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7414322064741806082/)), an autonomous floating garbage collector ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7407029702940385280/)), and an Arduino + Processing ultrasonic radar ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7378733830985125888/))."
   ],
   "repositories": [
+    {
+      "name": "Bheeshmam",
+      "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ) and Hindi (हिन्दी), powered by Flutter and Gemini 2.5 Flash.",
+      "url": "https://github.com/DhigveerrajuG/Bheeshmam",
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "hindi",
+        "kannada",
+        "language-learning",
+        "voice-tutor"
+      ],
+      "updatedAt": "2026-12-09T12:10:24Z"
+    },
     {
       "name": "Vishwakarma",
       "description": "Modern Robotics & AI Engineering Portfolio — Autonomous YOLOv8 Edge Vision, Embedded PWM Motor Actuation, and Physical Intelligence Systems.",
