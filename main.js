@@ -157,14 +157,14 @@ async function loadSyncedProfile() {
         const res = await fetch('./data/profile.json');
         if (!res.ok) return;
         const data = await res.json();
-        const repoMeta = document.getElementById('synced-repo-meta');
-        if (repoMeta && data.user && data.syncedAt) {
+        const bannerText = document.querySelector('.github-banner-text p');
+        if (bannerText && data.user && data.syncedAt) {
             const syncDate = new Date(data.syncedAt).toLocaleDateString('en-US', {
                 year: 'numeric',
                 month: 'short',
                 day: 'numeric'
             });
-            repoMeta.textContent = `${data.user.publicRepos} public repositories on @${data.user.login} • Last synced ${syncDate}.`;
+            bannerText.textContent = `${data.user.publicRepos} public repositories on @${data.user.login} • Last synced ${syncDate}.`;
         }
         const highlightsList = document.getElementById('synced-highlights-list');
         if (highlightsList && Array.isArray(data.highlights) && data.highlights.length > 0) {
@@ -208,18 +208,18 @@ function openProjectModal(projectId) {
 
     modalContentArea.innerHTML = `
         <div class="modal-header">
-            <span class="badge">${details.badge}</span>
-            <h2 class="modal-title">${details.title}</h2>
+            <span class="mono-tag">${details.badge}</span>
+            <h2 class="modal-title" id="modal-title">${details.title}</h2>
             <h4 class="modal-subtitle">${details.subtitle}</h4>
         </div>
         <p class="modal-summary">${details.summary}</p>
         <div class="project-modal-tabs">
             <button type="button" class="proj-tab-btn active" data-tab="arch">Architecture</button>
             ${details.codeSnippet ? '<button type="button" class="proj-tab-btn" data-tab="code">Source Code</button>' : ''}
-            ${details.schematics ? '<button type="button" class="proj-tab-btn" data-tab="specs">Specs &amp; Hardware</button>' : ''}
+            ${details.schematics ? '<button type="button" class="proj-tab-btn" data-tab="specs">Specs &amp; Pins</button>' : ''}
         </div>
         <div class="proj-tab-pane active" id="tab-pane-arch">
-            <h4 class="modal-section-heading">System Overview</h4>
+            <h4 class="modal-section-heading">Key Engineering Architecture</h4>
             <ul class="modal-arch-list">
                 ${details.architecture.map(item => `
                     <li>
@@ -228,9 +228,9 @@ function openProjectModal(projectId) {
                     </li>
                 `).join('')}
             </ul>
-            <h4 class="modal-section-heading">Stack</h4>
-            <div class="tag-list">
-                ${details.tech.map(t => `<span class="tag">${t}</span>`).join('')}
+            <h4 class="modal-tech-heading">Technologies Utilized</h4>
+            <div class="modal-tech-tags">
+                ${details.tech.map(t => `<span class="tech-tag">${t}</span>`).join('')}
             </div>
         </div>
         ${details.codeSnippet ? `
