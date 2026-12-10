@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T20:02:36.154Z",
+  "syncedAt": "2026-12-10T22:00:33.504Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
@@ -19,9 +19,9 @@
   ],
   "repositories": [
     {
-      "name": "Bheeshmam",
-      "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ) and Hindi (हिन्दी), powered by Flutter and Gemini 2.5 Flash.",
-      "url": "https://github.com/DhigveerrajuG/Bheeshmam",
+      "name": "BhasaVyas",
+      "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Malayalam (മലയാളം), and Telugu (తెలుగు), powered by Flutter and Google Gemini.",
+      "url": "https://github.com/DhigveerrajuG/BhasaVyas",
       "language": "Dart",
       "stars": 0,
       "forks": 0,
@@ -32,15 +32,18 @@
         "hindi",
         "kannada",
         "language-learning",
+        "malayalam",
+        "tamil",
+        "telugu",
         "voice-tutor"
       ],
-      "updatedAt": "2026-12-09T12:10:24Z"
+      "updatedAt": "2026-12-10T16:32:41Z"
     },
     {
       "name": "Vishwakarma",
-      "description": "Modern Robotics & AI Engineering Portfolio — Autonomous YOLOv8 Edge Vision, Embedded PWM Motor Actuation, and Physical Intelligence Systems.",
+      "description": "Robotics & AI engineering portfolio of Dhigveerraju G (GITAM Bengaluru) — Aqua-Sentry ASV, computer vision prototypes, and projects built with C, C++, Python, ROS, and Arduino.",
       "url": "https://github.com/DhigveerrajuG/Vishwakarma",
-      "language": "CSS",
+      "language": "HTML",
       "stars": 1,
       "forks": 0,
       "topics": [
@@ -54,14 +57,14 @@
         "typescript",
         "yolov8"
       ],
-      "updatedAt": "2026-12-07T10:05:52Z"
+      "updatedAt": "2026-12-10T10:26:33Z"
     },
     {
       "name": "GITAMBlrSIH",
-      "description": "Official portal, team registration, and 24-hour support desk for Smart India Hackathon (SIH) 2027 at Venture Development Centre (VDC), GITAM Bengaluru.",
+      "description": "Official portal for Smart India Hackathon (SIH) Internal Campus Selection at Venture Development Centre (VDC), GITAM Bengaluru.",
       "url": "https://github.com/DhigveerrajuG/GITAMBlrSIH",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "topics": [
         "gitam-bengaluru",
@@ -69,7 +72,25 @@
         "smart-india-hackathon",
         "vdc"
       ],
-      "updatedAt": "2026-11-29T12:03:50Z"
+      "updatedAt": "2026-12-10T09:38:56Z"
+    },
+    {
+      "name": "Aqua-Sentry",
+      "description": "Low-cost autonomous catamaran trash collector with passive flow-through mesh capture, Arduino thruster control, and OpenCV debris tracking.",
+      "url": "https://github.com/DhigveerrajuG/Aqua-Sentry",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "arduino",
+        "computer-vision",
+        "opencv",
+        "prototype",
+        "python",
+        "robotics",
+        "water-cleaner"
+      ],
+      "updatedAt": "2026-12-10T09:37:56Z"
     },
     {
       "name": "GBlr26sIh",
@@ -89,25 +110,7 @@
         "support-desk",
         "vanilla-javascript"
       ],
-      "updatedAt": "2026-11-29T11:59:18Z"
-    },
-    {
-      "name": "Aqua-Sentry",
-      "description": "Low-cost autonomous catamaran trash collector with passive flow-through mesh capture, Arduino thruster control, and OpenCV debris tracking.",
-      "url": "https://github.com/DhigveerrajuG/Aqua-Sentry",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "arduino",
-        "computer-vision",
-        "opencv",
-        "prototype",
-        "python",
-        "robotics",
-        "water-cleaner"
-      ],
-      "updatedAt": "2026-11-29T11:56:59Z"
+      "updatedAt": "2026-12-10T09:34:27Z"
     },
     {
       "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
