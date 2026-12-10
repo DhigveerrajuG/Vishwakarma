@@ -208,8 +208,8 @@ function openProjectModal(projectId) {
 
     modalContentArea.innerHTML = `
         <div class="modal-header">
-            <span class="project-category-badge vision">${details.badge}</span>
-            <h2 class="modal-title">${details.title}</h2>
+            <span class="mono-tag">${details.badge}</span>
+            <h2 class="modal-title" id="modal-title">${details.title}</h2>
             <h4 class="modal-subtitle">${details.subtitle}</h4>
         </div>
         <p class="modal-summary">${details.summary}</p>
