@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-11T22:55:53.829Z",
+  "syncedAt": "2026-12-12T21:39:56.518Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
     "bio": "I am a Robotics & Artificial Intelligence student based in India. My passion is building physical prototypes—bridging the gap between software algorithms and ph",
     "location": "India",
-    "publicRepos": 7,
+    "publicRepos": 6,
     "followers": 1,
     "profileUrl": "https://github.com/DhigveerrajuG",
     "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
@@ -23,7 +23,7 @@
       "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Malayalam (മലയാളം), and Telugu (తెలుగు), powered by Flutter and Google Gemini.",
       "url": "https://github.com/DhigveerrajuG/BhasaVyas",
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "topics": [
         "android",
@@ -37,7 +37,7 @@
         "telugu",
         "voice-tutor"
       ],
-      "updatedAt": "2026-12-11T03:37:11Z"
+      "updatedAt": "2026-12-12T04:58:31Z"
     },
     {
       "name": "Vishwakarma",
@@ -73,24 +73,6 @@
         "vdc"
       ],
       "updatedAt": "2026-12-10T09:38:56Z"
-    },
-    {
-      "name": "Aqua-Sentry",
-      "description": "Low-cost autonomous catamaran trash collector with passive flow-through mesh capture, Arduino thruster control, and OpenCV debris tracking.",
-      "url": "https://github.com/DhigveerrajuG/Aqua-Sentry",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "arduino",
-        "computer-vision",
-        "opencv",
-        "prototype",
-        "python",
-        "robotics",
-        "water-cleaner"
-      ],
-      "updatedAt": "2026-12-10T09:37:56Z"
     },
     {
       "name": "GBlr26sIh",
