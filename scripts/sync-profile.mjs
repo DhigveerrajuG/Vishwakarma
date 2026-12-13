@@ -31,7 +31,18 @@ function extractHighlights(readme) {
     .split('\n')
     .map((line) => line.trim())
     .filter((line) => line.startsWith('- '))
-    .map((line) => line.slice(2).replace(/\*\*/g, '').trim())
+    .map((line) =>
+      line
+        .slice(2)
+        .replace(/\*\*/g, '')
+        .replace(/\s*\(\[[^\]]+\]\([^)]+\)\)/g, '')
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+        .replace(/https?:\/\/\S+/g, '')
+        .replace(/\s{2,}/g, ' ')
+        .replace(/\.\s*\./g, '.')
+        .trim()
+    )
+    .filter(Boolean)
     .slice(0, 5);
 }
 
