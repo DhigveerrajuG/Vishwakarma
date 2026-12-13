@@ -261,7 +261,6 @@ body:not(.dark-mode) .theme-label-light {
     height: 1.5px;
     background: var(--text);
     width: 100%;
-    transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 /* Buttons */
@@ -428,29 +427,6 @@ body:not(.dark-mode) .btn-primary {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin-bottom: 20px;
-}
-
-.hero-quick-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.quick-pill {
-    font-family: var(--font-mono);
-    font-size: 0.76rem;
-    padding: 4px 10px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text-secondary);
-    transition: border-color 0.15s ease, color 0.15s ease;
-}
-
-.quick-pill:hover {
-    border-color: var(--accent);
-    color: var(--accent);
 }
 
 .hero-spec-card {
@@ -841,7 +817,7 @@ body:not(.dark-mode) .btn-primary {
 }
 
 .profile-link-card:hover {
-    border-color: var(--border-strong);
+    border-color: var(--accent);
 }
 
 .profile-link-card strong {
@@ -853,28 +829,6 @@ body:not(.dark-mode) .btn-primary {
     font-size: 0.8rem;
     color: var(--accent);
     word-break: break-all;
-}
-
-.profile-url:hover {
-    text-decoration: underline;
-}
-
-.copy-feedback {
-    margin-top: 16px;
-    padding: 10px 14px;
-    border-radius: var(--radius);
-    font-family: var(--font-mono);
-    font-size: 0.82rem;
-}
-
-.copy-feedback.is-success {
-    background: var(--success-bg);
-    color: var(--success);
-}
-
-.copy-feedback.is-error {
-    background: var(--error-bg);
-    color: var(--error);
 }
 
 /* Footer */

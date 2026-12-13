@@ -1,16 +1,5 @@
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
 data/*.json
 !data/profile.json
-data/contacts.json
-data/resume_requests.json
-!data/.gitkeep
-backend-java/bin/
-*.class
-dist/
 .vscode/
 .env
 .DS_Store
