@@ -490,57 +490,28 @@ function initModals() {
 }
 
 async function loadSyncedProfile() {
-    const badgeEl = document.getElementById('sync-status-badge');
-    const detailEl = document.getElementById('sync-status-detail');
-    const retryBtn = document.getElementById('sync-retry-btn');
-    const highlightsStateEl = document.getElementById('highlights-sync-state');
     const highlightsList = document.getElementById('synced-highlights-list');
-
-    if (retryBtn && !retryBtn.dataset.bound) {
-        retryBtn.dataset.bound = 'true';
-        retryBtn.addEventListener('click', () => {
-            void loadSyncedProfile();
-        });
-    }
-
-    if (badgeEl) {
-        badgeEl.className = 'sync-badge is-loading';
-        badgeEl.textContent = 'Syncing…';
-    }
-    if (retryBtn) retryBtn.hidden = true;
+    if (!highlightsList) return;
 
     try {
         const res = await fetch('./data/profile.json', { cache: 'no-cache' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        if (!res.ok) return;
         const data = await res.json();
 
-        const syncDate = data.syncedAt
-            ? new Date(data.syncedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
-            : 'Recently';
-
-        if (badgeEl) {
-            badgeEl.className = 'sync-badge is-success';
-            badgeEl.textContent = `Synced ${syncDate}`;
-        }
-        if (detailEl && data.user) {
-            detailEl.textContent = `${data.user.publicRepos} public repositories on @${data.user.login}.`;
-        }
-        if (highlightsStateEl) {
-            highlightsStateEl.textContent = `SYNCED ${syncDate.toUpperCase()}`;
-        }
-        if (highlightsList && Array.isArray(data.highlights) && data.highlights.length > 0) {
+        if (Array.isArray(data.highlights) && data.highlights.length > 0) {
             highlightsList.innerHTML = data.highlights
+                .map(item =>
+                    String(item)
+                        .replace(/\s*\(\[[^\]]+\]\([^)]+\)\)/g, '')
+                        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+                        .replace(/https?:\/\/\S+/g, '')
+                        .trim()
+                )
+                .filter(Boolean)
                 .map(item => `<li>${escapeHtml(item)}</li>`)
                 .join('');
         }
     } catch {
-        if (badgeEl) {
-            badgeEl.className = 'sync-badge is-error';
-            badgeEl.textContent = 'Offline / Cached';
-        }
-        if (detailEl) {
-            detailEl.textContent = 'Could not load live sync snapshot; showing built-in portfolio data.';
-        }
-        if (retryBtn) retryBtn.hidden = false;
+        // Keep built-in highlights silently if profile.json is unavailable
     }
 }
