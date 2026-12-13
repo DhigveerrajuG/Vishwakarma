@@ -3,7 +3,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initNavigation();
     initSectionReveal();
     initProjects();
-    initCopyLinks();
     void loadSyncedProfile();
 });
 
@@ -336,10 +335,9 @@ function closeProjectModal() {
 function openProjectModal(projectId, triggerEl) {
     const details = PROJECT_DETAILS[projectId];
     const modalBackdrop = document.getElementById('project-modal-backdrop');
-    const modalBox = document.getElementById('project-modal-box');
     const modalContentArea = document.getElementById('modal-content-area');
     const modalCloseBtn = document.getElementById('modal-close-btn');
-    if (!details || !modalContentArea || !modalBackdrop || !modalBox) return;
+    if (!details || !modalContentArea || !modalBackdrop) return;
 
     lastModalTrigger = triggerEl || document.activeElement;
 
@@ -489,36 +487,6 @@ function initModals() {
             }
         });
     }
-}
-
-function initCopyLinks() {
-    const feedbackEl = document.getElementById('copy-feedback');
-    const copyBtns = document.querySelectorAll('.copy-link-btn');
-    if (!feedbackEl || copyBtns.length === 0) return;
-
-    let timer = null;
-    copyBtns.forEach(btn => {
-        btn.addEventListener('click', async () => {
-            const value = btn.getAttribute('data-copy') || '';
-            if (!value) return;
-
-            feedbackEl.hidden = false;
-            feedbackEl.classList.remove('is-success', 'is-error');
-            try {
-                await navigator.clipboard.writeText(value);
-                feedbackEl.classList.add('is-success');
-                feedbackEl.textContent = `Copied to clipboard: ${value}`;
-            } catch {
-                feedbackEl.classList.add('is-error');
-                feedbackEl.textContent = `Could not copy automatically. Link: ${value}`;
-            }
-
-            if (timer) clearTimeout(timer);
-            timer = setTimeout(() => {
-                feedbackEl.hidden = true;
-            }, 3500);
-        });
-    });
 }
 
 async function loadSyncedProfile() {
