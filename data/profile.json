@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T21:39:56.518Z",
+  "syncedAt": "2026-12-14T03:03:05.951Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
@@ -11,11 +11,11 @@
     "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
   },
   "highlights": [
-    "Won Smart India Hackathon 2026 — Built and delivered a winning solution during a 24-hour hackathon with teammates at GITAM University Bengaluru (VDC). ([LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7515184484447764481/))",
-    "GitHub Community Club Workshop — Completed hands-on Git/GitHub training at GITAM Bengaluru and merged my first open-source contribution into `main`. ([LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7521523772105895936/))",
-    "Fusion 360 CAD Workshop — Explored 3D mechanical modeling, simulation, and AI-assisted design with the Dept. of Mechanical Engineering &amp; Design Labs. ([LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7518981559287332864/))",
-    "Industrial Visits &amp; Tech Expos — Observed automated manufacturing and EV/aerospace systems at Honda Motorcycle &amp; Scooters India ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7512728396951633921/)), Rail Wheel Factory ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7508715096257466368/)), Auto EV Bharath ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7402580385890705408/)), Bengaluru Space Expo 2026 ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7504224676689285120/)), and Bengaluru Tech Summit ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7402581410303258624/)).",
-    "Early Hardware &amp; IoT Prototypes — Built an ESP32 Wi-Fi RC car with IMU crash detection ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7414322064741806082/)), an autonomous floating garbage collector ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7407029702940385280/)), and an Arduino + Processing ultrasonic radar ([Post](https://www.linkedin.com/feed/update/urn:li:activity:7378733830985125888/))."
+    "Won Smart India Hackathon 2026 — Built and delivered a winning solution during a 24-hour hackathon with teammates at GITAM University Bengaluru (VDC).",
+    "GitHub Community Club Workshop — Completed hands-on Git/GitHub training at GITAM Bengaluru and merged my first open-source contribution into `main`.",
+    "Fusion 360 CAD Workshop — Explored 3D mechanical modeling, simulation, and AI-assisted design with the Dept. of Mechanical Engineering &amp; Design Labs.",
+    "Industrial Visits &amp; Tech Expos — Observed automated manufacturing and EV/aerospace systems at Honda Motorcycle &amp; Scooters India, Rail Wheel Factory, Auto EV Bharath, Bengaluru Space Expo 2026, and Bengaluru Tech Summit.",
+    "Early Hardware &amp; IoT Prototypes — Built an ESP32 Wi-Fi RC car with IMU crash detection, an autonomous floating garbage collector, and an Arduino + Processing ultrasonic radar."
   ],
   "repositories": [
     {
@@ -37,7 +37,7 @@
         "telugu",
         "voice-tutor"
       ],
-      "updatedAt": "2026-12-12T04:58:31Z"
+      "updatedAt": "2026-12-13T07:40:02Z"
     },
     {
       "name": "Vishwakarma",
