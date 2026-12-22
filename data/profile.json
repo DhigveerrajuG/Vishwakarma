@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T05:08:22.927Z",
+  "syncedAt": "2026-12-22T18:37:42.012Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
@@ -18,6 +18,28 @@
     "Early Hardware &amp; IoT Prototypes — Built an ESP32 Wi-Fi RC car with IMU crash detection, an autonomous floating garbage collector, and an Arduino + Processing ultrasonic radar."
   ],
   "repositories": [
+    {
+      "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
+      "description": "Autonomous Industrial Conveyor Belt Inspection System: Real-time YOLOv8 & ONNX defect detection (holes, cracks, breaks, foreign objects), dark-mode telemetry HUD, SSE/CSV reporting & safety monitoring.",
+      "url": "https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 2,
+      "topics": [
+        "computer-vision",
+        "conveyor-belt",
+        "deep-learning",
+        "defect-detection",
+        "industrial-automation",
+        "onnx",
+        "opencv",
+        "predictive-maintenance",
+        "pwa",
+        "real-time-telemetry",
+        "yolov8"
+      ],
+      "updatedAt": "2026-12-22T14:42:11Z"
+    },
     {
       "name": "BhasaVyas",
       "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Malayalam (മലയാളം), and Telugu (తెలుగు), powered by Flutter and Google Gemini.",
@@ -93,25 +115,6 @@
         "vanilla-javascript"
       ],
       "updatedAt": "2026-12-10T09:34:27Z"
-    },
-    {
-      "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
-      "description": "Autonomous Industrial Conveyor Belt Inspection System: Real-time defect detection (punctures, tears, cracks) using YOLOv8, live telemetry HUD & safety monitoring.",
-      "url": "https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 2,
-      "topics": [
-        "computer-vision",
-        "conveyor-belt",
-        "deep-learning",
-        "defect-detection",
-        "industrial-automation",
-        "opencv",
-        "real-time-telemetry",
-        "yolov8"
-      ],
-      "updatedAt": "2026-09-28T12:56:32Z"
     }
   ]
 }
