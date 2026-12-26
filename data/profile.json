@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T18:12:35.794Z",
+  "syncedAt": "2026-12-26T04:10:12.097Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
@@ -10,7 +10,13 @@
     "profileUrl": "https://github.com/DhigveerrajuG",
     "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
   },
-  "highlights": [],
+  "highlights": [
+    "Won Smart India Hackathon 2026 — Built and delivered a winning solution during a 24-hour hackathon with teammates at GITAM University Bengaluru (VDC).",
+    "GitHub Community Club Workshop — Completed hands-on Git/GitHub training at GITAM Bengaluru and merged my first open-source contribution into `main`.",
+    "Fusion 360 CAD Workshop — Explored 3D mechanical modeling, simulation, and AI-assisted design with the Dept. of Mechanical Engineering &amp; Design Labs.",
+    "Industrial Visits &amp; Tech Expos — Observed automated manufacturing and EV/aerospace systems at Honda Motorcycle &amp; Scooters India, Rail Wheel Factory, Auto EV Bharath, Bengaluru Space Expo 2026, and Bengaluru Tech Summit.",
+    "Early Hardware &amp; IoT Prototypes — Built an ESP32 Wi-Fi RC car with IMU crash detection, an autonomous floating garbage collector, and an Arduino + Processing ultrasonic radar."
+  ],
   "repositories": [
     {
       "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
