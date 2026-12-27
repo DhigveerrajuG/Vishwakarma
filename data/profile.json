@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T03:51:59.437Z",
+  "syncedAt": "2026-12-27T17:41:45.836Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
@@ -10,13 +10,7 @@
     "profileUrl": "https://github.com/DhigveerrajuG",
     "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
   },
-  "highlights": [
-    "Won Smart India Hackathon 2026 — Built and delivered a winning solution during a 24-hour hackathon with teammates at GITAM University Bengaluru (VDC).",
-    "GitHub Community Club Workshop — Completed hands-on Git/GitHub training at GITAM Bengaluru and merged my first open-source contribution into `main`.",
-    "Fusion 360 CAD Workshop — Explored 3D mechanical modeling, simulation, and AI-assisted design with the Dept. of Mechanical Engineering &amp; Design Labs.",
-    "Industrial Visits &amp; Tech Expos — Observed automated manufacturing and EV/aerospace systems at Honda Motorcycle &amp; Scooters India, Rail Wheel Factory, Auto EV Bharath, Bengaluru Space Expo 2026, and Bengaluru Tech Summit.",
-    "Early Hardware &amp; IoT Prototypes — Built an ESP32 Wi-Fi RC car with IMU crash detection, an autonomous floating garbage collector, and an Arduino + Processing ultrasonic radar."
-  ],
+  "highlights": [],
   "repositories": [
     {
       "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
@@ -38,7 +32,7 @@
         "real-time-telemetry",
         "yolov8"
       ],
-      "updatedAt": "2026-12-22T14:42:11Z"
+      "updatedAt": "2026-12-27T16:22:16Z"
     },
     {
       "name": "BhasaVyas",
@@ -46,7 +40,7 @@
       "url": "https://github.com/DhigveerrajuG/BhasaVyas",
       "language": "Dart",
       "stars": 1,
-      "forks": 1,
+      "forks": 2,
       "topics": [
         "android",
         "dart",
@@ -59,7 +53,27 @@
         "telugu",
         "voice-tutor"
       ],
-      "updatedAt": "2026-12-13T07:40:02Z"
+      "updatedAt": "2026-12-27T15:55:08Z"
+    },
+    {
+      "name": "GBlr26sIh",
+      "description": "Real-time floor issue-resolution portal and organizer command center for Smart India Hackathon (SIH), built with FastAPI, SQLAlchemy, and SSE.",
+      "url": "https://github.com/DhigveerrajuG/GBlr26sIh",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "fastapi",
+        "gitam-bengaluru",
+        "hackaton",
+        "issue-tracking",
+        "sqlalchemy",
+        "sqlite",
+        "sse",
+        "support-desk",
+        "vanilla-javascript"
+      ],
+      "updatedAt": "2026-12-27T09:42:18Z"
     },
     {
       "name": "Vishwakarma",
@@ -95,26 +109,6 @@
         "vdc"
       ],
       "updatedAt": "2026-12-10T09:38:56Z"
-    },
-    {
-      "name": "GBlr26sIh",
-      "description": "Real-time floor issue-resolution portal and organizer command center for Smart India Hackathon (SIH), built with FastAPI, SQLAlchemy, and SSE.",
-      "url": "https://github.com/DhigveerrajuG/GBlr26sIh",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "fastapi",
-        "gitam-bengaluru",
-        "hackaton",
-        "issue-tracking",
-        "sqlalchemy",
-        "sqlite",
-        "sse",
-        "support-desk",
-        "vanilla-javascript"
-      ],
-      "updatedAt": "2026-12-10T09:34:27Z"
     }
   ]
 }
