@@ -512,6 +512,6 @@ async function loadSyncedProfile() {
                 .join('');
         }
     } catch {
-        // Keep built-in highlights silently if profile.json is unavailable
+        return;
     }
 }

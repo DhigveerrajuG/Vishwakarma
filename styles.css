@@ -11,10 +11,6 @@
     --accent: #2563eb;
     --accent-hover: #1d4ed8;
     --accent-subtle: rgba(37, 99, 235, 0.08);
-    --success: #059669;
-    --success-bg: rgba(5, 150, 105, 0.1);
-    --error: #dc2626;
-    --error-bg: rgba(220, 38, 38, 0.1);
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-mono: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     --radius: 8px;
@@ -35,10 +31,6 @@ body.dark-mode {
     --accent: #38bdf8;
     --accent-hover: #7dd3fc;
     --accent-subtle: rgba(56, 189, 248, 0.1);
-    --success: #34d399;
-    --success-bg: rgba(52, 211, 153, 0.12);
-    --error: #f87171;
-    --error-bg: rgba(248, 113, 113, 0.12);
     --header-bg: rgba(11, 15, 23, 0.92);
 }
 
@@ -113,7 +105,6 @@ body:not(.dark-mode) .skip-link {
     padding: 0 24px;
 }
 
-/* Header & Navigation */
 .site-header {
     position: sticky;
     top: 0;
@@ -263,7 +254,6 @@ body:not(.dark-mode) .theme-label-light {
     width: 100%;
 }
 
-/* Buttons */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -321,7 +311,6 @@ body:not(.dark-mode) .btn-primary {
     color: var(--text);
 }
 
-/* Typography & Section Layout */
 .mono-eyebrow {
     display: inline-block;
     font-family: var(--font-mono);
@@ -382,7 +371,6 @@ body:not(.dark-mode) .btn-primary {
     font-size: 0.98rem;
 }
 
-/* Purposeful scroll orientation transition */
 .reveal-section.is-ready {
     opacity: 0;
     transform: translateY(10px);
@@ -394,7 +382,6 @@ body:not(.dark-mode) .btn-primary {
     transform: none;
 }
 
-/* Hero */
 .hero-section {
     padding: clamp(56px, 8vw, 96px) 0;
     scroll-margin-top: 68px;
@@ -472,7 +459,6 @@ body:not(.dark-mode) .btn-primary {
     color: var(--text);
 }
 
-/* Panels & Grids */
 .academics-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -523,7 +509,6 @@ body:not(.dark-mode) .btn-primary {
     color: var(--text-secondary);
 }
 
-/* Projects */
 .projects-toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -698,7 +683,6 @@ body:not(.dark-mode) .btn-primary {
     border-top: 1px solid var(--border);
 }
 
-/* Empty & Sync States */
 .empty-state {
     margin-top: 12px;
     padding: 36px 24px;
@@ -726,7 +710,6 @@ body:not(.dark-mode) .btn-primary {
     font-size: 0.9rem;
 }
 
-/* Profile Cards */
 .profile-link-card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -754,7 +737,6 @@ body:not(.dark-mode) .btn-primary {
     word-break: break-all;
 }
 
-/* Footer */
 .site-footer {
     border-top: 1px solid var(--border);
     padding: 24px 0;
@@ -767,7 +749,6 @@ body:not(.dark-mode) .btn-primary {
     gap: 16px;
 }
 
-/* Modal */
 .modal-backdrop {
     position: fixed;
     inset: 0;
@@ -975,7 +956,6 @@ body:not(.dark-mode) .btn-primary {
     gap: 10px;
 }
 
-/* Responsive */
 @media (max-width: 960px) {
     .hero-layout,
     .academics-grid,
