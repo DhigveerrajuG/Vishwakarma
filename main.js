@@ -497,7 +497,7 @@ async function loadSyncedProfile() {
         const data = await res.json();
 
         if (Array.isArray(data.highlights) && data.highlights.length > 0) {
-            highlightsList.innerHTML = data.highlights
+            const items = data.highlights
                 .map(item =>
                     String(item)
                         .replace(/\s*\(\[[^\]]+\]\([^)]+\)\)/g, '')
@@ -505,9 +505,17 @@ async function loadSyncedProfile() {
                         .replace(/https?:\/\/\S+/g, '')
                         .trim()
                 )
-                .filter(Boolean)
-                .map(item => `<li>${escapeHtml(item)}</li>`)
-                .join('');
+                .filter(Boolean);
+
+            if (items.length > 0) {
+                highlightsList.replaceChildren(
+                    ...items.map(text => {
+                        const li = document.createElement('li');
+                        li.textContent = text;
+                        return li;
+                    })
+                );
+            }
         }
     } catch {
         return;
