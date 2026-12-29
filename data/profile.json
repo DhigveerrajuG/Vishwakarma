@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T05:35:41.931Z",
+  "syncedAt": "2026-12-29T19:30:34.265Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
@@ -12,6 +12,27 @@
   },
   "highlights": [],
   "repositories": [
+    {
+      "name": "BhasaVyas",
+      "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Malayalam (മലയാളം), and Telugu (తెలుగు), powered by Flutter and Google Gemini.",
+      "url": "https://github.com/DhigveerrajuG/BhasaVyas",
+      "language": "Dart",
+      "stars": 1,
+      "forks": 2,
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "hindi",
+        "kannada",
+        "language-learning",
+        "malayalam",
+        "tamil",
+        "telugu",
+        "voice-tutor"
+      ],
+      "updatedAt": "2026-12-29T16:21:27Z"
+    },
     {
       "name": "Autonomous-Industrial-Conveyor-Belt-Inspection-System",
       "description": "Autonomous Industrial Conveyor Belt Inspection System: Real-time YOLOv8 & ONNX defect detection (holes, cracks, breaks, foreign objects), dark-mode telemetry HUD, SSE/CSV reporting & safety monitoring.",
@@ -33,27 +54,6 @@
         "yolov8"
       ],
       "updatedAt": "2026-12-29T03:59:34Z"
-    },
-    {
-      "name": "BhasaVyas",
-      "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Malayalam (മലയാളം), and Telugu (తెలుగు), powered by Flutter and Google Gemini.",
-      "url": "https://github.com/DhigveerrajuG/BhasaVyas",
-      "language": "Dart",
-      "stars": 1,
-      "forks": 2,
-      "topics": [
-        "android",
-        "dart",
-        "flutter",
-        "hindi",
-        "kannada",
-        "language-learning",
-        "malayalam",
-        "tamil",
-        "telugu",
-        "voice-tutor"
-      ],
-      "updatedAt": "2026-12-27T15:55:08Z"
     },
     {
       "name": "GBlr26sIh",
