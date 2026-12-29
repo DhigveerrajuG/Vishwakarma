@@ -23,16 +23,15 @@ Mechatronics, Robotics, and Automation Engineering undergraduate at **GITAM Deem
 
 ## Featured Engineering Projects
 
-### 1. Conveyor Sentinel AI — Industrial Conveyor Belt Inspection Prototype
-*Python and OpenCV computer vision prototype exploring surface defect detection (tears, punctures, and cracks) on conveyor belts with YOLOv8.*
-- **Stack**: Python, OpenCV, YOLOv8.
+### 1. Conveyor Sentinel AI — Industrial Conveyor Belt Inspection System
+*Real-time YOLOv8 & ONNX defect detection (holes, cracks, breaks, foreign objects) with dark-mode telemetry HUD and SSE/CSV reporting.*
+- **Stack**: Python, OpenCV, YOLOv8, ONNX, JavaScript.
 - **Repository**: [Autonomous-Industrial-Conveyor-Belt-Inspection-System](https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System)
 
-### 2. Aqua-Sentry — Autonomous Surface Vessel (ASV) Catamaran
-*WasteShark-inspired floating waste collector catamaran prototype utilizing passive hydrodynamic flow-through mesh capture, OpenCV webcam debris tracking with live HSV calibration, Arduino thruster control, and non-blocking ultrasonic avoidance.*
-- **Perception**: OpenCV surface debris segmentation with live HSV calibration and bearing estimation.
-- **Actuation**: Differential dual-thruster control with non-blocking ultrasonic obstacle avoidance.
-- **Repository**: [Aqua-Sentry](https://github.com/DhigveerrajuG/Aqua-Sentry)
+### 2. BhasaVyas — Interactive AI Voice & Text Language Tutor
+*Interactive AI voice and text tutor for spoken Kannada, Hindi, Tamil, Malayalam, and Telugu, powered by Flutter and Google Gemini.*
+- **Stack**: Flutter, Dart, Google Gemini.
+- **Repository**: [BhasaVyas](https://github.com/DhigveerrajuG/BhasaVyas)
 
 ### 3. SIH Operations Engine (`GBlr26sIh`) & GITAM SIH Portal
 *Hackathon floor issue-resolution portal and event website for Smart India Hackathon at GITAM Bengaluru VDC.*

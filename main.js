@@ -123,38 +123,36 @@ function initSectionReveal() {
 }
 
 const PROJECT_DETAILS = {
-    'aqua-sentry': {
-        title: 'Aqua-Sentry',
-        subtitle: 'Autonomous Surface Vessel (ASV) Catamaran',
-        badge: 'Robotics / ASV',
-        summary: 'A WasteShark-inspired autonomous catamaran floating waste collector prototype combining passive hydrodynamic flow-through mesh capture, OpenCV webcam debris tracking with live HSV calibration, Arduino thruster control, and non-blocking ultrasonic avoidance.',
+    'bhasavyas': {
+        title: 'BhasaVyas',
+        subtitle: 'Interactive AI Voice & Text Language Tutor',
+        badge: 'AI & Mobile',
+        summary: 'Interactive AI voice and text tutor for spoken Kannada, Hindi, Tamil, Malayalam, and Telugu, powered by Flutter and Google Gemini.',
         architecture: [
-            '<strong>Vision-Guided Debris Tracking:</strong> Real-time OpenCV webcam segmentation with live HSV calibration identifying floating surface waste and computing target bearing offsets.',
-            '<strong>Differential Dual-Thruster Control:</strong> Arduino-based motor mixing for catamaran steering, station-keeping, and passive hydrodynamic flow-through collection sweeps.',
-            '<strong>Non-Blocking Ultrasonic Avoidance:</strong> Waterproof ultrasonic sensor array triggering autonomous avoidance maneuvers around shoreline and dock obstacles.'
+            '<strong>Multilingual Support:</strong> Supports spoken and text practice across Kannada, Hindi, Tamil, Malayalam, and Telugu.',
+            '<strong>Voice &amp; Text Interaction:</strong> Built with Flutter for cross-platform mobile usage and integrated with Google Gemini for conversational tutoring.'
         ],
-        tech: ['Python', 'OpenCV', 'Arduino', 'C++', 'Ultrasonic Sensors', 'Differential Thrusters'],
-        github: 'https://github.com/DhigveerrajuG/Aqua-Sentry',
+        tech: ['Flutter', 'Dart', 'Google Gemini', 'Android'],
+        github: 'https://github.com/DhigveerrajuG/BhasaVyas',
         schematics: {
-            label: 'ASV Catamaran Control & Sensor Specifications',
+            label: 'Application Overview',
             specs: [
-                { key: 'Hull Configuration', value: 'Twin-hull catamaran with passive flow-through collection bay' },
-                { key: 'Primary Controller', value: 'Arduino microcontroller + dual motor driver' },
-                { key: 'Perception', value: 'OpenCV webcam debris tracking (live HSV) + ultrasonic array' },
-                { key: 'Propulsion', value: 'Differential dual underwater thrusters' }
+                { key: 'Framework', value: 'Flutter (Dart)' },
+                { key: 'AI Engine', value: 'Google Gemini' },
+                { key: 'Supported Languages', value: 'Kannada, Hindi, Tamil, Malayalam, Telugu' }
             ]
         }
     },
     'conveyor-sentinel': {
         title: 'Conveyor Sentinel AI',
-        subtitle: 'Industrial Conveyor Belt Inspection Prototype',
+        subtitle: 'Autonomous Industrial Conveyor Belt Inspection System',
         badge: 'Computer Vision',
-        summary: 'Python and OpenCV computer vision prototype exploring conveyor belt surface defect detection (tears, punctures, and cracks) with YOLOv8 object detection and contour analysis.',
+        summary: 'Real-time YOLOv8 and ONNX defect detection (holes, cracks, breaks, foreign objects) with dark-mode telemetry HUD, SSE/CSV reporting, and safety monitoring.',
         architecture: [
-            '<strong>Vision Prototype:</strong> Combines YOLOv8 object detection with OpenCV contour analysis to flag surface tears, punctures, and debris on conveyor belt footage.',
-            '<strong>Frame Processing:</strong> Converts frames to grayscale, applies Gaussian blur and thresholding, and draws bounding overlays on detected regions.'
+            '<strong>Defect Detection:</strong> Uses YOLOv8 and ONNX with OpenCV to detect holes, cracks, breaks, and foreign objects on conveyor belts.',
+            '<strong>Telemetry &amp; Reporting:</strong> Streams inspection telemetry via Server-Sent Events (SSE) with CSV export and safety monitoring.'
         ],
-        tech: ['Python', 'OpenCV', 'YOLOv8'],
+        tech: ['Python', 'OpenCV', 'YOLOv8', 'ONNX', 'JavaScript'],
         github: 'https://github.com/DhigveerrajuG/Autonomous-Industrial-Conveyor-Belt-Inspection-System',
         codeSnippet: {
             language: 'python',
