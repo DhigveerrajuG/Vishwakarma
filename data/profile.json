@@ -1,17 +1,27 @@
 {
-  "syncedAt": "2026-12-31T04:42:31.999Z",
+  "syncedAt": "2026-12-31T19:23:30.563Z",
   "user": {
     "login": "DhigveerrajuG",
     "name": "Dhigveerraju G",
     "bio": "I am a Robotics & Artificial Intelligence student based in India. My passion is building physical prototypes—bridging the gap between software algorithms and ph",
     "location": "India",
-    "publicRepos": 6,
+    "publicRepos": 7,
     "followers": 1,
     "profileUrl": "https://github.com/DhigveerrajuG",
     "linkedinUrl": "https://in.linkedin.com/in/dhigveerraju-g-69737036b"
   },
   "highlights": [],
   "repositories": [
+    {
+      "name": "BhasaVyas2.0",
+      "description": "",
+      "url": "https://github.com/DhigveerrajuG/BhasaVyas2.0",
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-31T10:46:53Z"
+    },
     {
       "name": "BhasaVyas",
       "description": "Interactive AI voice & text tutor for spoken Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Malayalam (മലയാളം), and Telugu (తెలుగు), powered by Flutter and Google Gemini.",
